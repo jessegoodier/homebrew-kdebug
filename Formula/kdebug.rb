@@ -3,8 +3,8 @@ class Kdebug < Formula
 
   desc "Universal Kubernetes Debug Container Utility"
   homepage "https://github.com/jessegoodier/kdebug"
-  url "https://files.pythonhosted.org/packages/f2/4d/d7605f6089f22e326f7ce27fd5bfafc4c1fec7dc00dd8ae6bcc4a1ee3638/kdebug-0.7.3.tar.gz"
-  sha256 "a9ddc290faa1443b5595f21f7f63626774c40388a22dec57a9263ef4739140b2"
+  url "https://files.pythonhosted.org/packages/9b/b2/d30278c8db5c5ef4f65c05abaf1f8b6f9af6255667d68f355cf49ffd45a7/kdebug-0.8.1.tar.gz"
+  sha256 "2da1b97338294e7c6adb091e2e429c25c71084a5236713d39b857d165d80b061"
   license "MIT"
 
   depends_on "python@3.13"
